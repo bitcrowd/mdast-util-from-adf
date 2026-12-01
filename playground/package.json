@@ -15,7 +15,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@atlaskit/editor-common": "^133.7.0",
+    "@atlaskit/editor-common": "^138.10.2",
     "@atlaskit/editor-core": "^240.0.2",
     "clsx": "^2.1.1",
     "mdast-util-from-adf": "file:..",
