@@ -1,0 +1,10 @@
+{
+  "name": "@atlassian/afm-i18n-platform-native-embeds-native-embeds-common",
+  "version": "1.7.0",
+  "private": true,
+  "description": "Stub for a private Atlassian package that is not published to the public npm registry (required by @atlaskit/native-embeds-common).",
+  "type": "module",
+  "exports": {
+    "./i18n/*": "./empty.js"
+  }
+}
